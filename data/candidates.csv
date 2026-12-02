@@ -55,58 +55,58 @@ AR-03,House,AR,3,R+13,-24.9,True,Steve Womack,Republican,R,127497,54.8,True,True
 AR-03,House,AR,3,R+13,-24.9,True,Robb Ryerse,Democratic,D,96591,41.5,False,False,-13.3,12.7,11.6
 AR-04,House,AR,4,R+20,-39.9,True,Bruce Westerman,Republican,R,131513,65.5,True,True,30.9,-9.1,-9.0
 AR-04,House,AR,4,R+20,-39.9,True,James Russell III,Democratic,D,69376,34.5,False,False,-30.9,9.1,9.0
-CA Governor,Governor,CA,0,D+12,20.1,True,Xavier Becerra,Democratic,D,8740949,65.7,True,False,31.3,7.3,11.2
-CA Governor,Governor,CA,0,D+12,20.1,True,Steve Hilton,Republican,R,4571129,34.3,False,False,-31.3,-7.3,-11.2
-CA-01,House,CA,1,D+7,,True,Mike McGuire,Democratic,D,171234,59.0,True,False,18.0,4.0,
-CA-01,House,CA,1,D+7,,True,James Gallagher,Republican,R,119093,41.0,False,True,-18.0,-4.0,
-CA-02,House,CA,2,D+13,,True,Jared Huffman,Democratic,D,214892,66.8,True,True,33.5,7.5,
-CA-02,House,CA,2,D+13,,True,Robin Littau,Republican,R,106990,33.2,False,False,-33.5,-7.5,
-CA-03,House,CA,3,D+6,,True,Ami Bera,Democratic,D,181779,58.8,True,True,17.6,5.6,
-CA-03,House,CA,3,D+6,,True,Robb Tucker,Republican,R,127308,41.2,False,False,-17.6,-5.6,
-CA-04,House,CA,4,D+8,,True,Eric Jones,Democratic,D,136385,52.5,True,False,,,
-CA-04,House,CA,4,D+8,,True,Mike Thompson,Democratic,,123334,47.5,False,True,,,
-CA-05,House,CA,5,R+10,,True,Tom McClintock,Republican,R,164828,55.6,True,True,11.1,-8.9,
-CA-05,House,CA,5,R+10,,True,Michael Masuda,Democratic,D,131762,44.4,False,False,-11.1,8.9,
-CA-06,House,CA,6,D+5,,True,Richard Pan,Democratic,D,164074,58.9,True,False,17.8,7.8,
-CA-06,House,CA,6,D+5,,True,Kevin Kiley,other,R,114569,41.1,False,True,-17.8,-7.8,
+CA Governor,Governor,CA,0,D+12,20.1,True,Xavier Becerra,Democratic,D,8744520,65.7,True,False,31.3,7.3,11.2
+CA Governor,Governor,CA,0,D+12,20.1,True,Steve Hilton,Republican,R,4573675,34.3,False,False,-31.3,-7.3,-11.2
+CA-01,House,CA,1,D+7,,True,Mike McGuire,Democratic,D,171241,59.0,True,False,18.0,4.0,
+CA-01,House,CA,1,D+7,,True,James Gallagher,Republican,R,119099,41.0,False,True,-18.0,-4.0,
+CA-02,House,CA,2,D+13,,True,Jared Huffman,Democratic,D,215608,66.6,True,True,33.2,7.2,
+CA-02,House,CA,2,D+13,,True,Robin Littau,Republican,R,108102,33.4,False,False,-33.2,-7.2,
+CA-03,House,CA,3,D+6,,True,Ami Bera,Democratic,D,181785,58.8,True,True,17.6,5.6,
+CA-03,House,CA,3,D+6,,True,Robb Tucker,Republican,R,127313,41.2,False,False,-17.6,-5.6,
+CA-04,House,CA,4,D+8,,True,Eric Jones,Democratic,D,136428,52.5,True,False,,,
+CA-04,House,CA,4,D+8,,True,Mike Thompson,Democratic,,123373,47.5,False,True,,,
+CA-05,House,CA,5,R+10,,True,Tom McClintock,Republican,R,165144,55.6,True,True,11.1,-8.9,
+CA-05,House,CA,5,R+10,,True,Michael Masuda,Democratic,D,132029,44.4,False,False,-11.1,8.9,
+CA-06,House,CA,6,D+5,,True,Richard Pan,Democratic,D,164078,58.9,True,False,17.8,7.8,
+CA-06,House,CA,6,D+5,,True,Kevin Kiley,other,R,114581,41.1,False,True,-17.8,-7.8,
 CA-07,House,CA,7,D+7,,True,Doris Matsui,Democratic,D,133564,52.1,True,True,,,
-CA-07,House,CA,7,D+7,,True,Mai Vang,Democratic,,122589,47.9,False,False,,,
+CA-07,House,CA,7,D+7,,True,Mai Vang,Democratic,,122591,47.9,False,False,,,
 CA-08,House,CA,8,D+19,,True,John Garamendi,Democratic,D,192693,73.6,True,True,47.3,9.3,
 CA-08,House,CA,8,D+19,,True,Rudy Recile,Republican,R,68960,26.4,False,False,-47.3,-9.3,
-CA-09,House,CA,9,D+8,,True,Josh Harder,Democratic,D,145395,67.3,True,True,34.6,18.6,
+CA-09,House,CA,9,D+8,,True,Josh Harder,Democratic,D,145403,67.3,True,True,34.6,18.6,
 CA-09,House,CA,9,D+8,,True,John McBride,Republican,R,70686,32.7,False,False,-34.6,-18.6,
-CA-10,House,CA,10,D+18,,True,Mark DeSaulnier,Democratic,D,219927,69.8,True,True,39.6,3.6,
-CA-10,House,CA,10,D+18,,True,Jeff Frese,Republican,R,95070,30.2,False,False,-39.6,-3.6,
+CA-10,House,CA,10,D+18,,True,Mark DeSaulnier,Democratic,D,219937,69.8,True,True,39.6,3.6,
+CA-10,House,CA,10,D+18,,True,Jeff Frese,Republican,R,95073,30.2,False,False,-39.6,-3.6,
 CA-11,House,CA,11,D+36,,True,Scott Wiener,Democratic,D,161047,53.3,True,False,,,
 CA-11,House,CA,11,D+36,,True,Connie Chan,Democratic,,141127,46.7,False,False,,,
 CA-12,House,CA,12,D+39,,True,Lateefah Simon,Democratic,D,207333,80.4,True,True,,,
 CA-12,House,CA,12,D+39,,True,Jamie Joyce,Democratic,,50519,19.6,False,False,,,
-CA-13,House,CA,13,D+2,,True,Adam Gray,Democratic,D,110148,62.8,True,True,25.7,21.7,
-CA-13,House,CA,13,D+2,,True,Kevin Lincoln,Republican,R,65111,37.2,False,False,-25.7,-21.7,
+CA-13,House,CA,13,D+2,,True,Adam Gray,Democratic,D,110254,62.9,True,True,25.7,21.7,
+CA-13,House,CA,13,D+2,,True,Kevin Lincoln,Republican,R,65137,37.1,False,False,-25.7,-21.7,
 CA-14,House,CA,14,D+19,,True,Aisha Wahab,Democratic,D,122451,57.6,True,True,,,
 CA-14,House,CA,14,D+19,,True,Melissa Hernandez,Democratic,,90268,42.4,False,False,,,
-CA-15,House,CA,15,D+26,,True,Kevin Mullin,Democratic,D,197161,80.0,True,True,59.9,7.9,
-CA-15,House,CA,15,D+26,,True,Charles Hoelter,Republican,R,49429,20.0,False,False,-59.9,-7.9,
-CA-16,House,CA,16,D+25,,True,Sam Liccardo,Democratic,D,219856,78.0,True,True,56.0,6.0,
-CA-16,House,CA,16,D+25,,True,Peter Soulé,Republican,R,62051,22.0,False,False,-56.0,-6.0,
+CA-15,House,CA,15,D+26,,True,Kevin Mullin,Democratic,D,197187,80.0,True,True,59.9,7.9,
+CA-15,House,CA,15,D+26,,True,Charles Hoelter,Republican,R,49434,20.0,False,False,-59.9,-7.9,
+CA-16,House,CA,16,D+25,,True,Sam Liccardo,Democratic,D,219865,78.0,True,True,56.0,6.0,
+CA-16,House,CA,16,D+25,,True,Peter Soulé,Republican,R,62052,22.0,False,False,-56.0,-6.0,
 CA-17,House,CA,17,D+21,,True,Ro Khanna,Democratic,D,154671,72.8,True,True,45.5,3.5,
 CA-17,House,CA,17,D+21,,True,Ritesh Tandon,Republican,R,57881,27.2,False,False,-45.5,-3.5,
-CA-18,House,CA,18,D+16,,True,Zoe Lofgren,Democratic,D,146338,73.1,True,True,46.2,14.2,
-CA-18,House,CA,18,D+16,,True,Shane Lewis,Republican,R,53841,26.9,False,False,-46.2,-14.2,
-CA-19,House,CA,19,D+18,,True,Jimmy Panetta,Democratic,D,225281,72.1,True,True,44.1,8.1,
-CA-19,House,CA,19,D+18,,True,Peter Verbica,Republican,R,87311,27.9,False,False,-44.1,-8.1,
-CA-20,House,CA,20,R+16,,True,Vince Fong,Republican,R,154387,61.0,True,True,22.0,-10.0,
-CA-20,House,CA,20,R+16,,True,Sandra Van Scotter,Democratic,D,98618,39.0,False,False,-22.0,10.0,
-CA-21,House,CA,21,D+5,,True,Jim Costa,Democratic,D,109894,65.0,True,True,30.1,20.1,
-CA-21,House,CA,21,D+5,,True,Kyle Kirkland,Republican,R,59097,35.0,False,False,-30.1,-20.1,
-CA-22,House,CA,22,D+1,,True,Randy Villegas,Democratic,D,103689,68.2,True,False,36.4,34.4,
-CA-22,House,CA,22,D+1,,True,David Valadao,Republican,R,48371,31.8,False,True,-36.4,-34.4,
-CA-23,House,CA,23,R+9,,True,Jay Obernolte,Republican,R,110239,50.7,True,True,1.3,-16.7,
+CA-18,House,CA,18,D+16,,True,Zoe Lofgren,Democratic,D,146385,73.1,True,True,46.2,14.2,
+CA-18,House,CA,18,D+16,,True,Shane Lewis,Republican,R,53856,26.9,False,False,-46.2,-14.2,
+CA-19,House,CA,19,D+18,,True,Jimmy Panetta,Democratic,D,225363,72.1,True,True,44.1,8.1,
+CA-19,House,CA,19,D+18,,True,Peter Verbica,Republican,R,87327,27.9,False,False,-44.1,-8.1,
+CA-20,House,CA,20,R+16,,True,Vince Fong,Republican,R,154543,61.0,True,True,22.0,-10.0,
+CA-20,House,CA,20,R+16,,True,Sandra Van Scotter,Democratic,D,98764,39.0,False,False,-22.0,10.0,
+CA-21,House,CA,21,D+5,,True,Jim Costa,Democratic,D,111199,65.1,True,True,30.3,20.3,
+CA-21,House,CA,21,D+5,,True,Kyle Kirkland,Republican,R,59547,34.9,False,False,-30.3,-20.3,
+CA-22,House,CA,22,D+1,,True,Randy Villegas,Democratic,D,103976,68.2,True,False,36.4,34.4,
+CA-22,House,CA,22,D+1,,True,David Valadao,Republican,R,48471,31.8,False,True,-36.4,-34.4,
+CA-23,House,CA,23,R+9,,True,Jay Obernolte,Republican,R,110243,50.7,True,True,1.3,-16.7,
 CA-23,House,CA,23,R+9,,True,Tessa Hodge,Democratic,D,107332,49.3,False,False,-1.3,16.7,
-CA-24,House,CA,24,D+13,,True,Salud Carbajal,Democratic,D,197176,66.4,True,True,32.9,6.9,
-CA-24,House,CA,24,D+13,,True,Bob Smith,Republican,R,99639,33.6,False,False,-32.9,-6.9,
-CA-25,House,CA,25,D+4,,True,Raul Ruiz,Democratic,D,147805,66.1,True,True,32.3,24.3,
-CA-25,House,CA,25,D+4,,True,Joe Males,Republican,R,75643,33.9,False,False,-32.3,-24.3,
+CA-24,House,CA,24,D+13,,True,Salud Carbajal,Democratic,D,197248,66.4,True,True,32.9,6.9,
+CA-24,House,CA,24,D+13,,True,Bob Smith,Republican,R,99655,33.6,False,False,-32.9,-6.9,
+CA-25,House,CA,25,D+4,,True,Raul Ruiz,Democratic,D,147841,66.2,True,True,32.3,24.3,
+CA-25,House,CA,25,D+4,,True,Joe Males,Republican,R,75646,33.8,False,False,-32.3,-24.3,
 CA-26,House,CA,26,D+9,,True,Jacqui Irwin,Democratic,D,178908,63.5,True,False,27.0,9.0,
 CA-26,House,CA,26,D+9,,True,Sam Gallucci,Republican,R,102880,36.5,False,False,-27.0,-9.0,
 CA-27,House,CA,27,D+6,,True,George Whitesides,Democratic,D,149275,64.2,True,True,28.4,16.4,
@@ -125,7 +125,7 @@ CA-33,House,CA,33,D+7,,True,Pete Aguilar,Democratic,D,141703,69.1,True,True,38.1
 CA-33,House,CA,33,D+7,,True,Stephanie Vargas,Republican,R,63464,30.9,False,False,-38.1,-24.1,
 CA-34,House,CA,34,D+28,,True,Angela Gonzales-Torres,Democratic,D,108818,62.2,True,False,,,
 CA-34,House,CA,34,D+28,,True,Jimmy Gomez,Democratic,,66121,37.8,False,True,,,
-CA-35,House,CA,35,D+6,,True,Norma Torres,Democratic,D,142174,66.9,True,True,33.8,21.8,
+CA-35,House,CA,35,D+6,,True,Norma Torres,Democratic,D,142175,66.9,True,True,33.8,21.8,
 CA-35,House,CA,35,D+6,,True,Mike Cargile,Republican,R,70313,33.1,False,False,-33.8,-21.8,
 CA-36,House,CA,36,D+21,,True,Ted Lieu,Democratic,D,224286,73.0,True,True,46.1,4.1,
 CA-36,House,CA,36,D+21,,True,Houston Brignano,Republican,R,82807,27.0,False,False,-46.1,-4.1,
@@ -133,10 +133,10 @@ CA-37,House,CA,37,D+33,,True,Sydney Kamlager-Dove,Democratic,D,111732,60.8,True,
 CA-37,House,CA,37,D+33,,True,Samantha Mota,Democratic,,72112,39.2,False,False,,,
 CA-38,House,CA,38,D+8,,True,Hilda Solis,Democratic,D,145577,67.5,True,False,34.9,18.9,
 CA-38,House,CA,38,D+8,,True,Pedro Casas,Republican,R,70233,32.5,False,False,-34.9,-18.9,
-CA-39,House,CA,39,D+7,,True,Mark Takano,Democratic,D,138270,69.5,True,True,39.0,25.0,
-CA-39,House,CA,39,D+7,,True,Steve Manos,Republican,R,60688,30.5,False,False,-39.0,-25.0,
-CA-40,House,CA,40,R+6,,True,Ken Calvert,Republican,R,132518,52.5,True,False,,,
-CA-40,House,CA,40,R+6,,True,Young Kim,Republican,,120098,47.5,False,True,,,
+CA-39,House,CA,39,D+7,,True,Mark Takano,Democratic,D,138279,69.5,True,True,39.0,25.0,
+CA-39,House,CA,39,D+7,,True,Steve Manos,Republican,R,60690,30.5,False,False,-39.0,-25.0,
+CA-40,House,CA,40,R+6,,True,Ken Calvert,Republican,R,132519,52.5,True,False,,,
+CA-40,House,CA,40,R+6,,True,Young Kim,Republican,,120100,47.5,False,True,,,
 CA-41,House,CA,41,D+9,,True,Linda Sánchez,Democratic,D,171380,67.6,True,True,35.2,17.2,
 CA-41,House,CA,41,D+9,,True,Mitch Clemmons,Republican,R,82171,32.4,False,False,-35.2,-17.2,
 CA-42,House,CA,42,D+8,,True,Robert Garcia,Democratic,D,175594,62.0,True,True,23.9,7.9,
@@ -151,16 +151,16 @@ CA-46,House,CA,46,D+10,,True,Lou Correa,Democratic,D,139833,71.6,True,True,43.1,
 CA-46,House,CA,46,D+10,,True,David Pan,Republican,R,55585,28.4,False,False,-43.1,-23.1,
 CA-47,House,CA,47,D+6,,True,Dave Min,Democratic,D,167221,58.6,True,True,17.2,5.2,
 CA-47,House,CA,47,D+6,,True,Jenny Rae Le Roux,Republican,R,118186,41.4,False,False,-17.2,-5.2,
-CA-48,House,CA,48,D+2,,True,Marni von Wilpert,Democratic,D,168799,59.9,True,False,19.8,15.8,
-CA-48,House,CA,48,D+2,,True,Jim Desmond,Republican,R,113028,40.1,False,False,-19.8,-15.8,
-CA-49,House,CA,49,D+7,,True,Mike Levin,Democratic,D,193264,59.6,True,True,19.2,5.2,
-CA-49,House,CA,49,D+7,,True,Armen Kurdian,Republican,R,131059,40.4,False,False,-19.2,-5.2,
-CA-50,House,CA,50,D+10,,True,Scott Peters,Democratic,D,198428,63.8,True,True,27.6,7.6,
-CA-50,House,CA,50,D+10,,True,Steve Cohen,Republican,R,112625,36.2,False,False,-27.6,-7.6,
-CA-51,House,CA,51,D+10,,True,Sara Jacobs,Democratic,D,193292,66.3,True,True,32.5,12.5,
-CA-51,House,CA,51,D+10,,True,Ricardo Cabrera,Republican,R,98394,33.7,False,False,-32.5,-12.5,
-CA-52,House,CA,52,D+11,,True,Juan Vargas,Democratic,D,159281,71.9,True,True,43.7,21.7,
-CA-52,House,CA,52,D+11,,True,Jeff Belle,Republican,R,62384,28.1,False,False,-43.7,-21.7,
+CA-48,House,CA,48,D+2,,True,Marni von Wilpert,Democratic,D,168837,59.9,True,False,19.8,15.8,
+CA-48,House,CA,48,D+2,,True,Jim Desmond,Republican,R,113040,40.1,False,False,-19.8,-15.8,
+CA-49,House,CA,49,D+7,,True,Mike Levin,Democratic,D,193328,59.6,True,True,19.2,5.2,
+CA-49,House,CA,49,D+7,,True,Armen Kurdian,Republican,R,131103,40.4,False,False,-19.2,-5.2,
+CA-50,House,CA,50,D+10,,True,Scott Peters,Democratic,D,198487,63.8,True,True,27.6,7.6,
+CA-50,House,CA,50,D+10,,True,Steve Cohen,Republican,R,112655,36.2,False,False,-27.6,-7.6,
+CA-51,House,CA,51,D+10,,True,Sara Jacobs,Democratic,D,193383,66.3,True,True,32.5,12.5,
+CA-51,House,CA,51,D+10,,True,Ricardo Cabrera,Republican,R,98421,33.7,False,False,-32.5,-12.5,
+CA-52,House,CA,52,D+11,,True,Juan Vargas,Democratic,D,159362,71.9,True,True,43.7,21.7,
+CA-52,House,CA,52,D+11,,True,Jeff Belle,Republican,R,62400,28.1,False,False,-43.7,-21.7,
 CO Senate,Senate,CO,0,D+6,11.0,True,John Hickenlooper,Democratic,D,1629604,60.5,True,True,25.5,13.5,14.5
 CO Senate,Senate,CO,0,D+6,11.0,True,Mark Baisley,Republican,R,942159,35.0,False,False,-25.5,-13.5,-14.5
 CO Governor,Governor,CO,0,D+6,11.0,True,Phil Weiser,Democratic,D,1639208,61.1,True,False,27.9,15.9,16.9
@@ -531,12 +531,12 @@ MO-07,House,MO,7,R+21,-42.6,True,Eric Burlison,Republican,R,158413,62.2,True,Tru
 MO-07,House,MO,7,R+21,-42.6,True,Missi Hesketh,Democratic,D,90186,35.4,False,False,-26.8,15.2,15.8
 MO-08,House,MO,8,R+27,-54.0,True,Jason Smith,Republican,R,151524,67.6,True,True,38.4,-15.6,-15.6
 MO-08,House,MO,8,R+27,-54.0,True,Chris Reichard,Democratic,D,65511,29.2,False,False,-38.4,15.6,15.6
-MT Senate,Senate,MT,0,R+10,-19.9,True,Kurt Alme,Republican,R,235549,48.2,True,False,10.4,-9.6,-9.5
-MT Senate,Senate,MT,0,R+10,-19.9,True,Seth Bodnar,ind,D,184551,37.7,False,False,-10.4,9.6,9.5
-MT-01,House,MT,1,R+5,-11.5,True,Sam Forstag,Democratic,D,135096,50.5,True,False,3.9,13.9,15.4
-MT-01,House,MT,1,R+5,-11.5,True,Aaron Flint,Republican,R,124747,46.6,False,False,-3.9,-13.9,-15.4
-MT-02,House,MT,2,R+15,-29.5,True,Troy Downing,Republican,R,128148,58.1,True,True,25.8,-4.2,-3.7
-MT-02,House,MT,2,R+15,-29.5,True,Brian Miller,Democratic,D,71170,32.3,False,False,-25.8,4.2,3.7
+MT Senate,Senate,MT,0,R+10,-19.9,True,Kurt Alme,Republican,R,235693,48.1,True,False,10.4,-9.6,-9.5
+MT Senate,Senate,MT,0,R+10,-19.9,True,Seth Bodnar,ind,D,184574,37.7,False,False,-10.4,9.6,9.5
+MT-01,House,MT,1,R+5,-11.5,True,Sam Forstag,Democratic,D,135132,50.5,True,False,3.8,13.8,15.3
+MT-01,House,MT,1,R+5,-11.5,True,Aaron Flint,Republican,R,124854,46.6,False,False,-3.8,-13.8,-15.3
+MT-02,House,MT,2,R+15,-29.5,True,Troy Downing,Republican,R,128172,58.1,True,True,25.8,-4.2,-3.7
+MT-02,House,MT,2,R+15,-29.5,True,Brian Miller,Democratic,D,71179,32.3,False,False,-25.8,4.2,3.7
 NE Senate,Senate,NE,0,R+10,-20.6,True,Pete Ricketts,Republican,R,382401,49.8,True,True,5.7,-14.3,-14.9
 NE Senate,Senate,NE,0,R+10,-20.6,True,Dan Osborn,other,D,338741,44.2,False,False,-5.7,14.3,14.9
 NE Governor,Governor,NE,0,R+10,-20.6,True,Jim Pillen,Republican,R,385502,50.2,True,True,7.4,-12.6,-13.2
@@ -983,23 +983,23 @@ WV-01,House,WV,1,R+22,-44.4,True,Carol Miller,Republican,R,119087,57.1,True,True
 WV-01,House,WV,1,R+22,-44.4,True,Vince George,Democratic,D,82705,39.6,False,False,-17.4,26.6,27.0
 WV-02,House,WV,2,R+20,-39.6,True,Riley Moore,Republican,R,144109,59.4,True,True,18.7,-21.3,-20.9
 WV-02,House,WV,2,R+20,-39.6,True,Ace Parsi,Democratic,D,98615,40.6,False,False,-18.7,21.3,20.9
-WI Governor,Governor,WI,0,EVEN,-0.9,True,David Crowley,Democratic,D,1440993,54.0,True,False,8.0,8.0,8.9
-WI Governor,Governor,WI,0,EVEN,-0.9,True,Tom Tiffany,Republican,R,1227677,46.0,False,False,-8.0,-8.0,-8.9
-WI-01,House,WI,1,R+2,-4.5,True,Mitchell Berman,Democratic,D,158839,52.0,True,False,3.9,7.9,8.4
-WI-01,House,WI,1,R+2,-4.5,True,Bryan Steil,Republican,R,146885,48.0,False,True,-3.9,-7.9,-8.4
-WI-02,House,WI,2,D+21,40.0,True,Mark Pocan,Democratic,D,317125,100.0,True,True,,,
-WI-03,House,WI,3,R+3,-7.4,True,Rebecca Cooke,Democratic,D,172757,52.4,True,False,6.6,12.6,14.0
-WI-03,House,WI,3,R+3,-7.4,True,Derrick Van Orden,Republican,R,150873,45.8,False,False,-6.6,-12.6,-14.0
-WI-04,House,WI,4,D+26,51.4,True,Gwen Moore,Democratic,D,211898,80.0,True,True,62.5,10.5,11.1
-WI-04,House,WI,4,D+26,51.4,True,Tim Rogers,Republican,R,46301,17.5,False,False,-62.5,-10.5,-11.1
-WI-05,House,WI,5,R+11,-22.1,True,Scott Fitzgerald,Republican,R,220992,59.0,True,True,18.1,-3.9,-4.0
-WI-05,House,WI,5,R+11,-22.1,True,Andrew Beck,Democratic,D,153277,41.0,False,False,-18.1,3.9,4.0
-WI-06,House,WI,6,R+8,-16.4,True,Glenn Grothman,Republican,R,172138,52.8,True,True,9.4,-6.6,-7.0
-WI-06,House,WI,6,R+8,-16.4,True,Brad Smith,Democratic,D,141346,43.3,False,False,-9.4,6.6,7.0
-WI-07,House,WI,7,R+11,-22.5,True,Michael Alfonso,Republican,R,191822,56.4,True,False,12.8,-9.2,-9.7
-WI-07,House,WI,7,R+11,-22.5,True,Fred Clark,Democratic,D,148172,43.6,False,False,-12.8,9.2,9.7
-WI-08,House,WI,8,R+8,-16.2,True,Tony Wied,Republican,R,177258,53.9,True,True,7.8,-8.2,-8.4
-WI-08,House,WI,8,R+8,-16.2,True,Rick Crosson,Democratic,D,151471,46.1,False,False,-7.8,8.2,8.4
+WI Governor,Governor,WI,0,EVEN,-0.9,True,David Crowley,Democratic,D,1441175,53.9,True,False,8.0,8.0,8.9
+WI Governor,Governor,WI,0,EVEN,-0.9,True,Tom Tiffany,Republican,R,1227984,45.9,False,False,-8.0,-8.0,-8.9
+WI-01,House,WI,1,R+2,-4.5,True,Mitchell Berman,Democratic,D,158860,51.9,True,False,3.9,7.9,8.4
+WI-01,House,WI,1,R+2,-4.5,True,Bryan Steil,Republican,R,146897,48.0,False,True,-3.9,-7.9,-8.4
+WI-02,House,WI,2,D+21,40.0,True,Mark Pocan,Democratic,D,317156,97.6,True,True,,,
+WI-03,House,WI,3,R+3,-7.4,True,Rebecca Cooke,Democratic,D,173080,52.4,True,False,6.6,12.6,14.0
+WI-03,House,WI,3,R+3,-7.4,True,Derrick Van Orden,Republican,R,151211,45.8,False,False,-6.6,-12.6,-14.0
+WI-04,House,WI,4,D+26,51.4,True,Gwen Moore,Democratic,D,211908,79.9,True,True,62.4,10.4,11.0
+WI-04,House,WI,4,D+26,51.4,True,Tim Rogers,Republican,R,46301,17.5,False,False,-62.4,-10.4,-11.0
+WI-05,House,WI,5,R+11,-22.1,True,Scott Fitzgerald,Republican,R,220999,59.0,True,True,18.1,-3.9,-4.0
+WI-05,House,WI,5,R+11,-22.1,True,Andrew Beck,Democratic,D,153288,40.9,False,False,-18.1,3.9,4.0
+WI-06,House,WI,6,R+8,-16.4,True,Glenn Grothman,Republican,R,172232,52.8,True,True,9.4,-6.6,-7.0
+WI-06,House,WI,6,R+8,-16.4,True,Brad Smith,Democratic,D,141399,43.3,False,False,-9.4,6.6,7.0
+WI-07,House,WI,7,R+11,-22.5,True,Michael Alfonso,Republican,R,191846,56.3,True,False,12.7,-9.3,-9.8
+WI-07,House,WI,7,R+11,-22.5,True,Fred Clark,Democratic,D,148645,43.6,False,False,-12.7,9.3,9.8
+WI-08,House,WI,8,R+8,-16.2,True,Tony Wied,Republican,R,177291,54.1,True,True,8.2,-7.8,-8.0
+WI-08,House,WI,8,R+8,-16.2,True,Rick Crosson,Democratic,D,150334,45.9,False,False,-8.2,7.8,8.0
 WY Senate,Senate,WY,0,R+23,-46.2,True,Harriet Hageman,Republican,R,122174,64.9,True,False,30.3,-15.7,-15.9
 WY Senate,Senate,WY,0,R+23,-46.2,True,James Byrd,Democratic,D,65105,34.6,False,False,-30.3,15.7,15.9
 WY Governor,Governor,WY,0,R+23,-46.2,True,Eric Barlow,Republican,R,128496,68.1,True,False,,,
