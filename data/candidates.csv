@@ -181,18 +181,18 @@ CO-07,House,CO,7,D+8,15.0,True,Brittany Pettersen,Democratic,D,230042,60.7,True,
 CO-07,House,CO,7,D+8,15.0,True,Tim Bennett,Republican,R,136990,36.2,False,False,-24.6,-8.6,-9.6
 CO-08,House,CO,8,EVEN,-1.8,True,Manny Rutinel,Democratic,D,160955,55.5,True,False,14.9,14.9,16.7
 CO-08,House,CO,8,EVEN,-1.8,True,Gabe Evans,Republican,R,117709,40.6,False,True,-14.9,-14.9,-16.7
-CT Governor,Governor,CT,0,D+8,14.5,True,Ned Lamont,Democratic,D,772265,59.6,True,True,19.1,3.1,4.6
-CT Governor,Governor,CT,0,D+8,14.5,True,Ryan Fazio,Republican,R,524244,40.4,False,False,-19.1,-3.1,-4.6
-CT-01,House,CT,1,D+12,22.9,True,Luke Bronin,Democratic,D,170473,67.3,True,False,36.3,12.3,13.4
+CT Governor,Governor,CT,0,D+8,14.5,True,Ned Lamont,Democratic,D,772250,59.6,True,True,19.1,3.1,4.6
+CT Governor,Governor,CT,0,D+8,14.5,True,Ryan Fazio,Republican,R,524233,40.4,False,False,-19.1,-3.1,-4.6
+CT-01,House,CT,1,D+12,22.9,True,Luke Bronin,Democratic,D,170477,67.3,True,False,36.3,12.3,13.4
 CT-01,House,CT,1,D+12,22.9,True,Amy Chai,Republican,R,78461,31.0,False,False,-36.3,-12.3,-13.4
 CT-02,House,CT,2,D+4,7.7,True,Joe Courtney,Democratic,D,180834,62.3,True,True,24.7,16.7,17.0
-CT-02,House,CT,2,D+4,7.7,True,George Austin,Republican,R,109202,37.7,False,False,-24.7,-16.7,-17.0
-CT-03,House,CT,3,D+8,14.1,True,Rosa DeLauro,Democratic,D,151261,61.4,True,True,25.7,9.7,11.6
-CT-03,House,CT,3,D+8,14.1,True,Christopher Lancia,Republican,R,87885,35.7,False,False,-25.7,-9.7,-11.6
-CT-04,House,CT,4,D+13,23.4,True,Jim Himes,Democratic,D,157485,65.6,True,True,33.1,7.1,9.7
-CT-04,House,CT,4,D+13,23.4,True,Michael Goldstein,Republican,R,78059,32.5,False,False,-33.1,-7.1,-9.7
-CT-05,House,CT,5,D+3,5.6,True,Jahana Hayes,Democratic,D,146365,57.8,True,True,15.7,9.7,10.1
-CT-05,House,CT,5,D+3,5.6,True,Chris Shea,Republican,R,106670,42.2,False,False,-15.7,-9.7,-10.1
+CT-02,House,CT,2,D+4,7.7,True,George Austin,Republican,R,109202,37.6,False,False,-24.7,-16.7,-17.0
+CT-03,House,CT,3,D+8,14.1,True,Rosa DeLauro,Democratic,D,151261,61.2,True,True,25.6,9.6,11.5
+CT-03,House,CT,3,D+8,14.1,True,Christopher Lancia,Republican,R,87885,35.6,False,False,-25.6,-9.6,-11.5
+CT-04,House,CT,4,D+13,23.4,True,Jim Himes,Democratic,D,157412,65.6,True,True,33.1,7.1,9.7
+CT-04,House,CT,4,D+13,23.4,True,Michael Goldstein,Republican,R,78052,32.5,False,False,-33.1,-7.1,-9.7
+CT-05,House,CT,5,D+3,5.6,True,Jahana Hayes,Democratic,D,146370,57.8,True,True,15.7,9.7,10.1
+CT-05,House,CT,5,D+3,5.6,True,Chris Shea,Republican,R,106670,42.1,False,False,-15.7,-9.7,-10.1
 DE Senate,Senate,DE,0,D+8,14.7,True,Chris Coons,Democratic,D,240587,63.4,True,True,27.1,11.1,12.4
 DE Senate,Senate,DE,0,D+8,14.7,True,Mike Katz,Republican,R,137837,36.3,False,False,-27.1,-11.1,-12.4
 DE-AL,House,DE,0,D+8,14.7,True,Sarah McBride,Democratic,D,243687,64.3,True,True,28.7,12.7,14.0
@@ -547,16 +547,16 @@ NE-02,House,NE,2,D+3,4.6,True,Denise Powell,Democratic,D,147699,56.8,True,False,
 NE-02,House,NE,2,D+3,4.6,True,Brinker Harding,Republican,R,105417,40.6,False,False,-16.3,-10.3,-11.7
 NE-03,House,NE,3,R+27,-53.8,True,Adrian Smith,Republican,R,174552,71.0,True,True,51.0,-3.0,-2.8
 NE-03,House,NE,3,R+27,-53.8,True,Becky Stille,Democratic,D,49109,20.0,False,False,-51.0,3.0,2.8
-NV Governor,Governor,NV,0,R+1,-3.0,True,Aaron Ford,Democratic,D,563151,51.6,True,False,7.6,9.6,10.6
-NV Governor,Governor,NV,0,R+1,-3.0,True,Joe Lombardo,Republican,R,480595,44.0,False,True,-7.6,-9.6,-10.6
-NV-01,House,NV,1,D+2,2.3,True,Dina Titus,Democratic,D,140944,59.2,True,True,21.5,17.5,19.2
-NV-01,House,NV,1,D+2,2.3,True,Carrie Buck,Republican,R,89724,37.7,False,False,-21.5,-17.5,-19.2
-NV-02,House,NV,2,R+7,-14.0,True,Teresa Benitez-Thompson,Democratic,D,161624,50.2,True,False,5.9,19.9,19.9
-NV-02,House,NV,2,R+7,-14.0,True,David Flippo,Republican,R,142761,44.3,False,False,-5.9,-19.9,-19.9
-NV-03,House,NV,3,D+1,-0.7,True,Susie Lee,Democratic,D,161418,59.6,True,True,21.5,19.5,22.2
-NV-03,House,NV,3,D+1,-0.7,True,Marty O'Donnell,Republican,R,103197,38.1,False,False,-21.5,-19.5,-22.2
-NV-04,House,NV,4,D+2,2.8,True,Steven Horsford,Democratic,D,152281,60.4,True,True,22.7,18.7,19.9
-NV-04,House,NV,4,D+2,2.8,True,Cody Whipple,Republican,R,95097,37.7,False,False,-22.7,-18.7,-19.9
+NV Governor,Governor,NV,0,R+1,-3.0,True,Aaron Ford,Democratic,D,568433,51.7,True,False,7.8,9.8,10.8
+NV Governor,Governor,NV,0,R+1,-3.0,True,Joe Lombardo,Republican,R,482325,43.9,False,True,-7.8,-9.8,-10.8
+NV-01,House,NV,1,D+2,2.3,True,Dina Titus,Democratic,D,142035,59.3,True,True,21.7,17.7,19.4
+NV-01,House,NV,1,D+2,2.3,True,Carrie Buck,Republican,R,90024,37.6,False,False,-21.7,-17.7,-19.4
+NV-02,House,NV,2,R+7,-14.0,True,Teresa Benitez-Thompson,Democratic,D,163773,50.4,True,False,6.3,20.3,20.3
+NV-02,House,NV,2,R+7,-14.0,True,David Flippo,Republican,R,143336,44.1,False,False,-6.3,-20.3,-20.3
+NV-03,House,NV,3,D+1,-0.7,True,Susie Lee,Democratic,D,162520,59.6,True,True,21.6,19.6,22.3
+NV-03,House,NV,3,D+1,-0.7,True,Marty O'Donnell,Republican,R,103629,38.0,False,False,-21.6,-19.6,-22.3
+NV-04,House,NV,4,D+2,2.8,True,Steven Horsford,Democratic,D,153396,60.5,True,True,22.9,18.9,20.1
+NV-04,House,NV,4,D+2,2.8,True,Cody Whipple,Republican,R,95401,37.6,False,False,-22.9,-18.9,-20.1
 NH Senate,Senate,NH,0,D+2,2.8,True,Chris Pappas,Democratic,D,356425,55.9,True,False,13.8,9.8,11.0
 NH Senate,Senate,NH,0,D+2,2.8,True,John Sununu,Republican,R,268712,42.2,False,False,-13.8,-9.8,-11.0
 NH Governor,Governor,NH,0,D+2,2.8,True,Kelly Ayotte,Republican,R,324734,51.4,True,True,4.3,8.3,7.1
@@ -687,10 +687,10 @@ NC-14,House,NC,14,R+8,,True,Lakesha Womack,Democratic,D,147920,51.1,True,False,2
 NC-14,House,NC,14,R+8,,True,Tim Moore,Republican,R,141353,48.9,False,True,-2.3,-18.3,
 ND-AL,House,ND,0,R+18,-36.8,True,Julie Fedorchak,Republican,R,134636,57.3,True,True,20.7,-15.3,-16.1
 ND-AL,House,ND,0,R+18,-36.8,True,Trygve Hammer,Democratic,D,86088,36.6,False,False,-20.7,15.3,16.1
-OH Senate (special),Senate,OH,0,R+5,-11.2,True,Sherrod Brown,Democratic,D,2334442,50.2,True,False,5.2,15.2,16.4
-OH Senate (special),Senate,OH,0,R+5,-11.2,True,Jon Husted,Republican,R,2094366,45.0,False,True,-5.2,-15.2,-16.4
-OH Governor,Governor,OH,0,R+5,-11.2,True,Amy Acton,Democratic,D,2439487,52.5,True,False,8.3,18.3,19.5
-OH Governor,Governor,OH,0,R+5,-11.2,True,Vivek Ramaswamy,Republican,R,2055514,44.2,False,False,-8.3,-18.3,-19.5
+OH Senate (special),Senate,OH,0,R+5,-11.2,True,Sherrod Brown,Democratic,D,2336547,50.2,True,False,5.2,15.2,16.4
+OH Senate (special),Senate,OH,0,R+5,-11.2,True,Jon Husted,Republican,R,2094784,45.0,False,True,-5.2,-15.2,-16.4
+OH Governor,Governor,OH,0,R+5,-11.2,True,Amy Acton,Democratic,D,2441612,52.5,True,False,8.3,18.3,19.5
+OH Governor,Governor,OH,0,R+5,-11.2,True,Vivek Ramaswamy,Republican,R,2055928,44.2,False,False,-8.3,-18.3,-19.5
 OH-01,House,OH,1,R+1,,True,Greg Landsman,Democratic,D,180660,54.8,True,True,12.2,14.2,
 OH-01,House,OH,1,R+1,,True,Eric Conroy,Republican,R,140362,42.5,False,False,-12.2,-14.2,
 OH-02,House,OH,2,R+21,,True,David Taylor,Republican,R,176852,64.1,True,True,28.2,-13.8,
@@ -707,8 +707,8 @@ OH-07,House,OH,7,R+5,,True,Brian Poindexter,Democratic,D,180702,54.9,True,False,
 OH-07,House,OH,7,R+5,,True,Max Miller,Republican,R,148352,45.1,False,True,-9.8,-19.8,
 OH-08,House,OH,8,R+8,,True,Warren Davidson,Republican,R,169872,52.0,True,True,3.9,-12.1,
 OH-08,House,OH,8,R+8,,True,Vanessa Enoch,Democratic,D,157115,48.0,False,False,-3.9,12.1,
-OH-09,House,OH,9,R+5,,True,Marcy Kaptur,Democratic,D,161763,52.9,True,True,5.8,15.8,
-OH-09,House,OH,9,R+5,,True,Derek Merrin,Republican,R,144017,47.1,False,False,-5.8,-15.8,
+OH-09,House,OH,9,R+5,,True,Marcy Kaptur,Democratic,D,163894,53.2,True,True,6.3,16.3,
+OH-09,House,OH,9,R+5,,True,Derek Merrin,Republican,R,144436,46.8,False,False,-6.3,-16.3,
 OH-10,House,OH,10,R+4,,True,Kristina Knickerbocker,Democratic,D,153431,49.6,True,False,2.2,10.2,
 OH-10,House,OH,10,R+4,,True,Mike Turner,Republican,R,146663,47.4,False,True,-2.2,-10.2,
 OH-11,House,OH,11,D+28,,True,Shontel Brown,Democratic,D,219971,83.5,True,True,67.1,11.1,
@@ -819,28 +819,28 @@ SD Governor,Governor,SD,0,R+15,-29.2,True,Larry Rhoden,Republican,R,193335,63.5,
 SD Governor,Governor,SD,0,R+15,-29.2,True,Dan Ahlers,Democratic,D,111161,36.5,False,False,-27.0,3.0,2.2
 SD-AL,House,SD,0,R+15,-29.2,True,Marty Jackley,Republican,R,195589,64.0,True,False,28.0,-2.0,-1.2
 SD-AL,House,SD,0,R+15,-29.2,True,Nikki Gronli,Democratic,D,109997,36.0,False,False,-28.0,2.0,1.2
-TN Senate,Senate,TN,0,R+14,-29.7,True,Bill Hagerty,Republican,R,1138457,55.1,True,True,12.2,-15.8,-17.5
-TN Senate,Senate,TN,0,R+14,-29.7,True,Marquita Bradshaw,Democratic,D,886974,42.9,False,False,-12.2,15.8,17.5
+TN Senate,Senate,TN,0,R+14,-29.7,True,Bill Hagerty,Republican,R,1138901,55.1,True,True,12.2,-15.8,-17.5
+TN Senate,Senate,TN,0,R+14,-29.7,True,Marquita Bradshaw,Democratic,D,887622,42.9,False,False,-12.2,15.8,17.5
 TN Governor,Governor,TN,0,R+14,-29.7,True,Marsha Blackburn,Republican,R,955298,45.5,True,False,2.5,-25.5,-27.2
 TN Governor,Governor,TN,0,R+14,-29.7,True,Jerri Green,Democratic,D,902615,43.0,False,False,-2.5,25.5,27.2
-TN-01,House,TN,1,R+29,,True,Diana Harshbarger,Republican,R,141117,67.4,True,True,37.9,-20.1,
-TN-01,House,TN,1,R+29,,True,Kristi Burke,Democratic,D,61682,29.5,False,False,-37.9,20.1,
-TN-02,House,TN,2,R+17,,True,Tim Burchett,Republican,R,144892,57.7,True,True,16.6,-17.4,
-TN-02,House,TN,2,R+17,,True,Michaela Barnett,Democratic,D,103311,41.2,False,False,-16.6,17.4,
-TN-03,House,TN,3,R+18,,True,Chuck Fleischmann,Republican,R,136110,57.6,True,True,17.4,-18.6,
-TN-03,House,TN,3,R+18,,True,Anna Golladay,Democratic,D,95051,40.2,False,False,-17.4,18.6,
+TN-01,House,TN,1,R+29,,True,Diana Harshbarger,Republican,R,141163,67.4,True,True,37.9,-20.1,
+TN-01,House,TN,1,R+29,,True,Kristi Burke,Democratic,D,61716,29.5,False,False,-37.9,20.1,
+TN-02,House,TN,2,R+17,,True,Tim Burchett,Republican,R,144945,57.7,True,True,16.6,-17.4,
+TN-02,House,TN,2,R+17,,True,Michaela Barnett,Democratic,D,103354,41.2,False,False,-16.6,17.4,
+TN-03,House,TN,3,R+18,,True,Chuck Fleischmann,Republican,R,136164,57.6,True,True,17.4,-18.6,
+TN-03,House,TN,3,R+18,,True,Anna Golladay,Democratic,D,95103,40.2,False,False,-17.4,18.6,
 TN-04,House,TN,4,R+11,,True,Victoria Broderick,Democratic,D,95722,48.9,True,False,0.2,22.2,
-TN-04,House,TN,4,R+11,,True,Scott DesJarlais,Republican,R,95361,48.7,False,True,-0.2,-22.2,
-TN-05,House,TN,5,R+10,,True,Charlie Hatcher,Republican,R,110408,51.7,True,False,4.9,-15.1,
-TN-05,House,TN,5,R+10,,True,Chaz Molder,Democratic,D,99841,46.7,False,False,-4.9,15.1,
-TN-06,House,TN,6,R+13,,True,Johnny Garrett,Republican,R,120950,50.8,True,False,3.3,-22.7,
-TN-06,House,TN,6,R+13,,True,Mike Croley,Democratic,D,113177,47.5,False,False,-3.3,22.7,
-TN-07,House,TN,7,R+11,,True,Matt Van Epps,Republican,R,121100,50.3,True,True,2.2,-19.8,
-TN-07,House,TN,7,R+11,,True,Darden Copeland,Democratic,D,115867,48.1,False,False,-2.2,19.8,
-TN-08,House,TN,8,R+10,,True,David Kustoff,Republican,R,114045,51.6,True,True,5.3,-14.7,
-TN-08,House,TN,8,R+10,,True,Heidi Kuhn,Democratic,D,102406,46.4,False,False,-5.3,14.7,
-TN-09,House,TN,9,R+9,,True,Brent Taylor,Republican,R,111968,49.6,True,False,1.1,-16.9,
-TN-09,House,TN,9,R+9,,True,Justin Pearson,Democratic,D,109429,48.5,False,False,-1.1,16.9,
+TN-04,House,TN,4,R+11,,True,Scott DesJarlais,Republican,R,95363,48.7,False,True,-0.2,-22.2,
+TN-05,House,TN,5,R+10,,True,Charlie Hatcher,Republican,R,110440,51.7,True,False,4.9,-15.1,
+TN-05,House,TN,5,R+10,,True,Chaz Molder,Democratic,D,99880,46.7,False,False,-4.9,15.1,
+TN-06,House,TN,6,R+13,,True,Johnny Garrett,Republican,R,121056,50.8,True,False,3.2,-22.8,
+TN-06,House,TN,6,R+13,,True,Mike Croley,Democratic,D,113345,47.5,False,False,-3.2,22.8,
+TN-07,House,TN,7,R+11,,True,Matt Van Epps,Republican,R,121170,50.3,True,True,2.2,-19.8,
+TN-07,House,TN,7,R+11,,True,Darden Copeland,Democratic,D,115962,48.1,False,False,-2.2,19.8,
+TN-08,House,TN,8,R+10,,True,David Kustoff,Republican,R,114063,51.6,True,True,5.3,-14.7,
+TN-08,House,TN,8,R+10,,True,Heidi Kuhn,Democratic,D,102436,46.4,False,False,-5.3,14.7,
+TN-09,House,TN,9,R+9,,True,Brent Taylor,Republican,R,111982,49.6,True,False,1.1,-16.9,
+TN-09,House,TN,9,R+9,,True,Justin Pearson,Democratic,D,109472,48.5,False,False,-1.1,16.9,
 TX Senate,Senate,TX,0,R+6,-13.7,True,James Talarico,Democratic,D,5447080,55.1,True,False,12.1,24.1,25.8
 TX Senate,Senate,TX,0,R+6,-13.7,True,Ken Paxton,Republican,R,4250704,43.0,False,False,-12.1,-24.1,-25.8
 TX Governor,Governor,TX,0,R+6,-13.7,True,Gina Hinojosa,Democratic,D,5232690,52.8,True,False,7.1,19.1,20.8
