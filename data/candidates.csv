@@ -296,8 +296,8 @@ HI-02,House,HI,2,D+12,21.6,True,Jill Tokuda,Democratic,D,129931,66.5,True,True,3
 HI-02,House,HI,2,D+12,21.6,True,Brenton Awa,Republican,R,65441,33.5,False,False,-33.0,-9.0,-11.4
 ID Senate,Senate,ID,0,R+18,-36.5,True,Jim Risch,Republican,R,402983,56.5,True,True,22.9,-13.1,-13.6
 ID Senate,Senate,ID,0,R+18,-36.5,True,Todd Achilles,ind,D,239422,33.6,False,False,-22.9,13.1,13.6
-ID Governor,Governor,ID,0,R+18,-36.5,True,Brad Little,Republican,R,408410,56.9,True,True,24.7,-11.3,-11.8
-ID Governor,Governor,ID,0,R+18,-36.5,True,Terri Pickens,Democratic,D,231475,32.2,False,False,-24.7,11.3,11.8
+ID Governor,Governor,ID,0,R+18,-36.5,True,Brad Little,Republican,R,408547,56.9,True,True,24.7,-11.3,-11.8
+ID Governor,Governor,ID,0,R+18,-36.5,True,Terri Pickens,Democratic,D,231485,32.3,False,False,-24.7,11.3,11.8
 ID-01,House,ID,1,R+22,-45.1,True,Russ Fulcher,Republican,R,244717,64.2,True,True,35.3,-8.7,-9.8
 ID-01,House,ID,1,R+22,-45.1,True,Kaylee Peterson,Democratic,D,110112,28.9,False,False,-35.3,8.7,9.8
 ID-02,House,ID,2,R+13,-26.7,True,Mike Simpson,Republican,R,170868,51.7,True,True,11.4,-14.6,-15.3
@@ -418,39 +418,39 @@ ME-01,House,ME,1,D+11,21.8,True,Chellie Pingree,Democratic,D,252194,66.0,True,Tr
 ME-01,House,ME,1,D+11,21.8,True,Ronald Russell,Republican,R,130155,34.0,False,False,-31.9,-9.9,-10.1
 ME-02,House,ME,2,R+4,-9.5,True,Paul LePage,Republican,R,170890,50.8,True,False,1.6,-6.4,-7.9
 ME-02,House,ME,2,R+4,-9.5,True,Matthew Dunlap,Democratic,D,165432,49.2,False,False,-1.6,6.4,7.9
-MD Governor,Governor,MD,0,D+15,28.5,True,Wes Moore,Democratic,D,1470907,65.5,True,True,35.0,5.0,6.5
-MD Governor,Governor,MD,0,D+15,28.5,True,Dan Cox,Republican,R,683658,30.4,False,False,-35.0,-5.0,-6.5
-MD-01,House,MD,1,R+8,-16.8,True,Andy Harris,Republican,R,165256,52.2,True,True,4.4,-11.6,-12.4
-MD-01,House,MD,1,R+8,-16.8,True,Dan Schwartz,Democratic,D,151285,47.8,False,False,-4.4,11.6,12.4
-MD-02,House,MD,2,D+10,18.3,True,Johnny Olszewski Jr.,Democratic,D,189855,65.2,True,True,30.3,10.3,12.0
+MD Governor,Governor,MD,0,D+15,28.5,True,Wes Moore,Democratic,D,1477881,65.4,True,True,35.1,5.1,6.6
+MD Governor,Governor,MD,0,D+15,28.5,True,Dan Cox,Republican,R,684056,30.3,False,False,-35.1,-5.1,-6.6
+MD-01,House,MD,1,R+8,-16.8,True,Andy Harris,Republican,R,165256,52.1,True,True,4.4,-11.6,-12.4
+MD-01,House,MD,1,R+8,-16.8,True,Dan Schwartz,Democratic,D,151285,47.7,False,False,-4.4,11.6,12.4
+MD-02,House,MD,2,D+10,18.3,True,Johnny Olszewski Jr.,Democratic,D,189855,65.0,True,True,30.3,10.3,12.0
 MD-02,House,MD,2,D+10,18.3,True,Dave Wallace,Republican,R,101464,34.8,False,False,-30.3,-10.3,-12.0
-MD-03,House,MD,3,D+12,23.5,True,Sarah Elfreth,Democratic,D,212087,67.9,True,True,35.9,11.9,12.4
-MD-03,House,MD,3,D+12,23.5,True,Berney Flowers,Republican,R,100088,32.1,False,False,-35.9,-11.9,-12.4
-MD-04,House,MD,4,D+39,73.2,True,Glenn Ivey,Democratic,D,181293,89.4,True,True,83.4,5.4,10.2
-MD-04,House,MD,4,D+39,73.2,True,George McDermott,Republican,R,12118,6.0,False,False,-83.4,-5.4,-10.2
-MD-05,House,MD,5,D+17,33.1,True,Adrian Boafo,Democratic,D,228446,71.2,True,False,42.3,8.3,9.2
-MD-05,House,MD,5,D+17,33.1,True,Chris Chaffee,Republican,R,92589,28.8,False,False,-42.3,-8.3,-9.2
-MD-06,House,MD,6,D+3,5.7,True,April McClain Delaney,Democratic,D,165031,59.5,True,True,21.7,15.7,16.0
-MD-06,House,MD,6,D+3,5.7,True,Robin Ficker,Republican,R,104682,37.7,False,False,-21.7,-15.7,-16.0
-MD-07,House,MD,7,D+31,58.6,True,Kweisi Mfume,Democratic,D,186984,85.5,True,True,70.9,8.9,12.3
-MD-07,House,MD,7,D+31,58.6,True,Scott Collier,Republican,R,31818,14.5,False,False,-70.9,-8.9,-12.3
-MD-08,House,MD,8,D+30,55.8,True,Jamie Raskin,Democratic,D,245949,83.7,True,True,69.0,9.0,13.2
-MD-08,House,MD,8,D+30,55.8,True,Cheryl Riley,Republican,R,42947,14.6,False,False,-69.0,-9.0,-13.2
+MD-03,House,MD,3,D+12,23.5,True,Sarah Elfreth,Democratic,D,212087,67.7,True,True,35.8,11.8,12.3
+MD-03,House,MD,3,D+12,23.5,True,Berney Flowers,Republican,R,100088,32.0,False,False,-35.8,-11.8,-12.3
+MD-04,House,MD,4,D+39,73.2,True,Glenn Ivey,Democratic,D,186318,89.3,True,True,83.3,5.3,10.1
+MD-04,House,MD,4,D+39,73.2,True,George McDermott,Republican,R,12382,5.9,False,False,-83.3,-5.3,-10.1
+MD-05,House,MD,5,D+17,33.1,True,Adrian Boafo,Democratic,D,229408,70.7,True,False,42.2,8.2,9.1
+MD-05,House,MD,5,D+17,33.1,True,Chris Chaffee,Republican,R,92643,28.6,False,False,-42.2,-8.2,-9.1
+MD-06,House,MD,6,D+3,5.7,True,April McClain Delaney,Democratic,D,165031,59.3,True,True,21.7,15.7,16.0
+MD-06,House,MD,6,D+3,5.7,True,Robin Ficker,Republican,R,104682,37.6,False,False,-21.7,-15.7,-16.0
+MD-07,House,MD,7,D+31,58.6,True,Kweisi Mfume,Democratic,D,186984,85.1,True,True,70.6,8.6,12.0
+MD-07,House,MD,7,D+31,58.6,True,Scott Collier,Republican,R,31818,14.5,False,False,-70.6,-8.6,-12.0
+MD-08,House,MD,8,D+30,55.8,True,Jamie Raskin,Democratic,D,245950,83.5,True,True,68.9,8.9,13.1
+MD-08,House,MD,8,D+30,55.8,True,Cheryl Riley,Republican,R,42947,14.6,False,False,-68.9,-8.9,-13.1
 MA Senate,Senate,MA,0,D+14,25.2,True,Ed Markey,Democratic,D,1718276,63.7,True,True,32.0,4.0,6.8
 MA Senate,Senate,MA,0,D+14,25.2,True,John Deaton,Republican,R,855969,31.7,False,False,-32.0,-4.0,-6.8
 MA Governor,Governor,MA,0,D+14,25.2,True,Maura Healey,Democratic,D,1691156,62.3,True,True,28.0,0.0,2.8
 MA Governor,Governor,MA,0,D+14,25.2,True,Michael Minogue,Republican,R,930508,34.3,False,False,-28.0,-0.0,-2.8
 MA-01,House,MA,1,D+8,13.8,True,Richard Neal,Democratic,D,180528,65.0,True,True,30.9,14.9,17.1
 MA-01,House,MA,1,D+8,13.8,True,Nadia Milleron,ind,R,94868,34.2,False,False,-30.9,-14.9,-17.1
-MA-02,House,MA,2,D+13,23.5,True,James McGovern,Democratic,D,198782,100.0,True,True,,,
+MA-02,House,MA,2,D+13,23.5,True,James McGovern,Democratic,D,234345,97.7,True,True,,,
 MA-03,House,MA,3,D+11,18.8,True,Lori Trahan,Democratic,D,180235,67.3,True,True,37.2,15.2,18.4
 MA-03,House,MA,3,D+11,18.8,True,Gary Grossi,Republican,R,80639,30.1,False,False,-37.2,-15.2,-18.4
 MA-04,House,MA,4,D+11,19.6,True,Jake Auchincloss,Democratic,D,201643,66.5,True,True,33.4,11.4,13.8
 MA-04,House,MA,4,D+11,19.6,True,Thomas Stalcup,Republican,R,100330,33.1,False,False,-33.4,-11.4,-13.8
-MA-05,House,MA,5,D+24,44.9,True,Katherine Clark,Democratic,D,206925,100.0,True,True,,,
+MA-05,House,MA,5,D+24,44.9,True,Katherine Clark,Democratic,D,233768,97.8,True,True,,,
 MA-06,House,MA,6,D+11,20.6,True,Dan Koh,Democratic,D,211483,63.4,True,False,26.9,4.9,6.3
 MA-06,House,MA,6,D+11,20.6,True,Micah Jones,Republican,R,121683,36.5,False,False,-26.9,-4.9,-6.3
-MA-07,House,MA,7,D+34,62.7,True,Ayanna Pressley,Democratic,D,158384,100.0,True,True,,,
+MA-07,House,MA,7,D+34,62.7,True,Ayanna Pressley,Democratic,D,185849,97.3,True,True,,,
 MA-08,House,MA,8,D+15,26.2,True,Stephen Lynch,Democratic,D,204532,69.7,True,True,43.4,13.4,17.2
 MA-08,House,MA,8,D+15,26.2,True,Robert Burke,Republican,R,77158,26.3,False,False,-43.4,-13.4,-17.2
 MA-09,House,MA,9,D+6,10.7,True,Bill Keating,Democratic,D,218204,60.9,True,True,21.9,9.9,11.2
@@ -489,8 +489,8 @@ MN Senate,Senate,MN,0,D+3,4.3,True,Peggy Flanagan,Democratic,D,1520871,53.7,True
 MN Senate,Senate,MN,0,D+3,4.3,True,Michele Tafoya,Republican,R,1233467,43.6,False,False,-10.1,-4.1,-5.8
 MN Governor,Governor,MN,0,D+3,4.3,True,Amy Klobuchar,Democratic,D,1569698,55.5,True,False,12.8,6.8,8.5
 MN Governor,Governor,MN,0,D+3,4.3,True,Lisa Demuth,Republican,R,1206583,42.6,False,False,-12.8,-6.8,-8.5
-MN-01,House,MN,1,R+6,-12.0,False,Jake Johnson,Democratic,D,163054,50.0,False,False,0.1,12.1,12.1
-MN-01,House,MN,1,R+6,-12.0,False,Brad Finstad,Republican,R,162733,49.9,False,True,-0.1,-12.1,-12.1
+MN-01,House,MN,1,R+6,-12.0,True,Jake Johnson,Democratic,D,163154,50.0,True,False,0.1,12.1,12.1
+MN-01,House,MN,1,R+6,-12.0,True,Brad Finstad,Republican,R,162837,50.0,False,True,-0.1,-12.1,-12.1
 MN-02,House,MN,2,D+3,5.8,True,Matt Little,Democratic,D,214254,57.1,True,False,14.3,8.3,8.5
 MN-02,House,MN,2,D+3,5.8,True,Eric Pratt,Republican,R,160636,42.8,False,False,-14.3,-8.3,-8.5
 MN-03,House,MN,3,D+11,21.3,True,Kelly Morrison,Democratic,D,242079,64.0,True,True,28.2,6.2,6.9
