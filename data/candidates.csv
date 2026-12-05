@@ -302,10 +302,10 @@ ID-01,House,ID,1,R+22,-45.1,True,Russ Fulcher,Republican,R,244717,64.2,True,True
 ID-01,House,ID,1,R+22,-45.1,True,Kaylee Peterson,Democratic,D,110112,28.9,False,False,-35.3,8.7,9.8
 ID-02,House,ID,2,R+13,-26.7,True,Mike Simpson,Republican,R,170868,51.7,True,True,11.4,-14.6,-15.3
 ID-02,House,ID,2,R+13,-26.7,True,Ellie Gilbreath,Democratic,D,133156,40.3,False,False,-11.4,14.6,15.3
-IL Senate,Senate,IL,0,D+6,11.0,True,Juliana Stratton,Democratic,D,2620547,62.1,True,False,25.7,13.7,14.7
-IL Senate,Senate,IL,0,D+6,11.0,True,Don Tracy,Republican,R,1534262,36.3,False,False,-25.7,-13.7,-14.7
-IL Governor,Governor,IL,0,D+6,11.0,True,JB Pritzker,Democratic,D,2575452,60.8,True,True,25.0,13.0,14.0
-IL Governor,Governor,IL,0,D+6,11.0,True,Darren Bailey,Republican,R,1516799,35.8,False,False,-25.0,-13.0,-14.0
+IL Senate,Senate,IL,0,D+6,11.0,True,Juliana Stratton,Democratic,D,2620555,62.1,True,False,25.7,13.7,14.7
+IL Senate,Senate,IL,0,D+6,11.0,True,Don Tracy,Republican,R,1534264,36.3,False,False,-25.7,-13.7,-14.7
+IL Governor,Governor,IL,0,D+6,11.0,True,JB Pritzker,Democratic,D,2575458,60.8,True,True,25.0,13.0,14.0
+IL Governor,Governor,IL,0,D+6,11.0,True,Darren Bailey,Republican,R,1516801,35.8,False,False,-25.0,-13.0,-14.0
 IL-01,House,IL,1,D+18,32.0,True,Jonathan Jackson,Democratic,D,176829,72.5,True,True,45.1,9.1,13.1
 IL-01,House,IL,1,D+18,32.0,True,Christian Maxwell,Republican,R,66948,27.5,False,False,-45.1,-9.1,-13.1
 IL-02,House,IL,2,D+18,33.1,True,Donna Miller,Democratic,D,164626,73.1,True,False,46.3,10.3,13.2
@@ -329,13 +329,13 @@ IL-10,House,IL,10,D+12,22.0,True,Carl Lambrecht,Republican,R,71862,29.5,False,Fa
 IL-11,House,IL,11,D+6,11.4,True,Bill Foster,Democratic,D,174344,64.5,True,True,29.0,17.0,17.6
 IL-11,House,IL,11,D+6,11.4,True,Jeff Walter,Republican,R,96060,35.5,False,False,-29.0,-17.0,-17.6
 IL-12,House,IL,12,R+22,-43.5,True,Mike Bost,Republican,R,196089,69.5,True,True,39.0,-5.0,-4.5
-IL-12,House,IL,12,R+22,-43.5,True,Julie Fortier,Democratic,D,86092,30.5,False,False,-39.0,5.0,4.5
+IL-12,House,IL,12,R+22,-43.5,True,Julie Fortier,Democratic,D,86093,30.5,False,False,-39.0,5.0,4.5
 IL-13,House,IL,13,D+5,10.6,True,Nikki Budzinski,Democratic,D,158289,62.7,True,True,25.4,15.4,14.8
 IL-13,House,IL,13,D+5,10.6,True,Jeff Wilson,Republican,R,94115,37.3,False,False,-25.4,-15.4,-14.8
 IL-14,House,IL,14,D+3,5.2,True,Lauren Underwood,Democratic,D,156983,62.9,True,True,25.8,19.8,20.6
 IL-14,House,IL,14,D+3,5.2,True,James Marter,Republican,R,92673,37.1,False,False,-25.8,-19.8,-20.6
-IL-15,House,IL,15,R+20,-39.9,True,Mary Miller,Republican,R,192933,66.9,True,True,33.7,-6.3,-6.2
-IL-15,House,IL,15,R+20,-39.9,True,Jennifer Todd,Democratic,D,95603,33.1,False,False,-33.7,6.3,6.2
+IL-15,House,IL,15,R+20,-39.9,True,Mary Miller,Republican,R,192935,66.9,True,True,33.7,-6.3,-6.2
+IL-15,House,IL,15,R+20,-39.9,True,Jennifer Todd,Democratic,D,95610,33.1,False,False,-33.7,6.3,6.2
 IL-16,House,IL,16,R+11,-22.7,True,Darin LaHood,Republican,R,173911,58.7,True,True,17.4,-4.6,-5.3
 IL-16,House,IL,16,R+11,-22.7,True,Paul Nolley,Democratic,D,122396,41.3,False,False,-17.4,4.6,5.3
 IL-17,House,IL,17,D+3,4.8,True,Eric Sorensen,Democratic,D,142220,60.2,True,True,20.4,14.4,15.6
@@ -515,22 +515,22 @@ MS-03,House,MS,3,R+14,-29.2,True,Michael Guest,Republican,R,147295,57.3,True,Tru
 MS-03,House,MS,3,R+14,-29.2,True,Michael Chiaradio,Democratic,D,106650,41.5,False,False,-15.8,12.2,13.4
 MS-04,House,MS,4,R+21,-42.5,True,Mike Ezell,Republican,R,133614,60.8,True,True,24.7,-17.3,-17.8
 MS-04,House,MS,4,R+21,-42.5,True,Jeffrey Hulum III,Democratic,D,79367,36.1,False,False,-24.7,17.3,17.8
-MO-01,House,MO,1,D+29,57.1,True,Wesley Bell,Democratic,D,189175,81.5,True,True,67.5,9.5,10.4
-MO-01,House,MO,1,D+29,57.1,True,Paul Berry III,Republican,R,32362,13.9,False,False,-67.5,-9.5,-10.4
-MO-02,House,MO,2,R+4,-7.9,True,Fred Wellman,Democratic,D,169523,51.1,True,False,4.9,12.9,12.8
-MO-02,House,MO,2,R+4,-7.9,True,Ann Wagner,Republican,R,153171,46.2,False,True,-4.9,-12.9,-12.8
-MO-03,House,MO,3,R+13,-26.8,True,Bob Onder,Republican,R,149372,52.9,True,True,8.5,-17.5,-18.3
-MO-03,House,MO,3,R+13,-26.8,True,Bethany Mann,Democratic,D,125433,44.4,False,False,-8.5,17.5,18.3
-MO-04,House,MO,4,R+21,-42.3,True,Mark Alford,Republican,R,154256,61.5,True,True,25.9,-16.1,-16.4
-MO-04,House,MO,4,R+21,-42.3,True,Jordan Herrera,Democratic,D,89196,35.6,False,False,-25.9,16.1,16.4
-MO-05,House,MO,5,D+12,23.2,True,Emanuel Cleaver II,Democratic,D,179256,69.5,True,True,41.4,17.4,18.2
-MO-05,House,MO,5,D+12,23.2,True,Rick Brattin,Republican,R,72572,28.1,False,False,-41.4,-17.4,-18.2
-MO-06,House,MO,6,R+19,-38.9,True,Chris Stigall,Republican,R,151374,58.7,True,False,19.7,-18.3,-19.2
-MO-06,House,MO,6,R+19,-38.9,True,Josh Smead,Democratic,D,100460,39.0,False,False,-19.7,18.3,19.2
-MO-07,House,MO,7,R+21,-42.6,True,Eric Burlison,Republican,R,158413,62.2,True,True,26.8,-15.2,-15.8
-MO-07,House,MO,7,R+21,-42.6,True,Missi Hesketh,Democratic,D,90186,35.4,False,False,-26.8,15.2,15.8
-MO-08,House,MO,8,R+27,-54.0,True,Jason Smith,Republican,R,151524,67.6,True,True,38.4,-15.6,-15.6
-MO-08,House,MO,8,R+27,-54.0,True,Chris Reichard,Democratic,D,65511,29.2,False,False,-38.4,15.6,15.6
+MO-01,House,MO,1,D+29,57.1,True,Wesley Bell,Democratic,D,189957,81.5,True,True,67.6,9.6,10.5
+MO-01,House,MO,1,D+29,57.1,True,Paul Berry III,Republican,R,32386,13.9,False,False,-67.6,-9.6,-10.5
+MO-02,House,MO,2,R+4,-7.9,True,Fred Wellman,Democratic,D,169791,51.2,True,False,5.0,13.0,12.9
+MO-02,House,MO,2,R+4,-7.9,True,Ann Wagner,Republican,R,153285,46.2,False,True,-5.0,-13.0,-12.9
+MO-03,House,MO,3,R+13,-26.8,True,Bob Onder,Republican,R,149464,52.9,True,True,8.4,-17.6,-18.4
+MO-03,House,MO,3,R+13,-26.8,True,Bethany Mann,Democratic,D,125597,44.4,False,False,-8.4,17.6,18.4
+MO-04,House,MO,4,R+21,-42.3,True,Mark Alford,Republican,R,154419,61.5,True,True,25.9,-16.1,-16.4
+MO-04,House,MO,4,R+21,-42.3,True,Jordan Herrera,Democratic,D,89413,35.6,False,False,-25.9,16.1,16.4
+MO-05,House,MO,5,D+12,23.2,True,Emanuel Cleaver II,Democratic,D,180491,69.6,True,True,41.5,17.5,18.3
+MO-05,House,MO,5,D+12,23.2,True,Rick Brattin,Republican,R,72799,28.1,False,False,-41.5,-17.5,-18.3
+MO-06,House,MO,6,R+19,-38.9,True,Chris Stigall,Republican,R,151461,58.6,True,False,19.6,-18.4,-19.3
+MO-06,House,MO,6,R+19,-38.9,True,Josh Smead,Democratic,D,100731,39.0,False,False,-19.6,18.4,19.3
+MO-07,House,MO,7,R+21,-42.6,True,Eric Burlison,Republican,R,158539,62.2,True,True,26.8,-15.2,-15.8
+MO-07,House,MO,7,R+21,-42.6,True,Missi Hesketh,Democratic,D,90307,35.4,False,False,-26.8,15.2,15.8
+MO-08,House,MO,8,R+27,-54.0,True,Jason Smith,Republican,R,151798,67.7,True,True,38.4,-15.6,-15.6
+MO-08,House,MO,8,R+27,-54.0,True,Chris Reichard,Democratic,D,65599,29.2,False,False,-38.4,15.6,15.6
 MT Senate,Senate,MT,0,R+10,-19.9,True,Kurt Alme,Republican,R,235693,48.1,True,False,10.4,-9.6,-9.5
 MT Senate,Senate,MT,0,R+10,-19.9,True,Seth Bodnar,ind,D,184574,37.7,False,False,-10.4,9.6,9.5
 MT-01,House,MT,1,R+5,-11.5,True,Sam Forstag,Democratic,D,135132,50.5,True,False,3.8,13.8,15.3
