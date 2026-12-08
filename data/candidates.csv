@@ -751,8 +751,8 @@ OR-05,House,OR,5,D+4,8.6,True,Janelle Bynum,Democratic,D,190023,54.0,True,True,1
 OR-05,House,OR,5,D+4,8.6,True,Patti Adair,Republican,R,153946,43.7,False,False,-10.2,-2.2,-1.6
 OR-06,House,OR,6,D+6,11.3,True,Andrea Salinas,Democratic,D,161915,58.0,True,True,16.1,4.1,4.8
 OR-06,House,OR,6,D+6,11.3,True,David Russ,Republican,R,116966,41.9,False,False,-16.1,-4.1,-4.8
-PA Governor,Governor,PA,0,R+1,-1.7,True,Josh Shapiro,Democratic,D,3039781,60.6,True,True,22.4,24.4,24.1
-PA Governor,Governor,PA,0,R+1,-1.7,True,Stacy Garrity,Republican,R,1914351,38.1,False,False,-22.4,-24.4,-24.1
+PA Governor,Governor,PA,0,R+1,-1.7,True,Josh Shapiro,Democratic,D,3039839,60.6,True,True,22.4,24.4,24.1
+PA Governor,Governor,PA,0,R+1,-1.7,True,Stacy Garrity,Republican,R,1914502,38.1,False,False,-22.4,-24.4,-24.1
 PA-01,House,PA,1,D+1,0.3,True,Bob Harvie,Democratic,D,189926,52.9,True,False,5.8,3.8,5.5
 PA-01,House,PA,1,D+1,0.3,True,Brian Fitzpatrick,Republican,R,169255,47.1,False,True,-5.8,-3.8,-5.5
 PA-02,House,PA,2,D+19,35.7,True,Brendan Boyle,Democratic,D,150784,80.9,True,True,61.7,23.7,26.0
@@ -765,12 +765,12 @@ PA-05,House,PA,5,D+15,28.6,True,Mary Gay Scanlon,Democratic,D,215985,72.2,True,T
 PA-05,House,PA,5,D+15,28.6,True,Nick Manganaro,Republican,R,83075,27.8,False,False,-44.4,-14.4,-15.8
 PA-06,House,PA,6,D+6,11.4,True,Chrissy Houlahan,Democratic,D,201244,64.5,True,True,29.0,17.0,17.6
 PA-06,House,PA,6,D+6,11.4,True,Marty Young,Republican,R,110843,35.5,False,False,-29.0,-17.0,-17.6
-PA-07,House,PA,7,R+1,-3.2,True,Bob Brooks,Democratic,D,166671,56.3,True,False,12.6,14.6,15.8
-PA-07,House,PA,7,R+1,-3.2,True,Ryan Mackenzie,Republican,R,129431,43.7,False,True,-12.6,-14.6,-15.8
+PA-07,House,PA,7,R+1,-3.2,True,Bob Brooks,Democratic,D,166667,56.3,True,False,12.6,14.6,15.8
+PA-07,House,PA,7,R+1,-3.2,True,Ryan Mackenzie,Republican,R,129432,43.7,False,True,-12.6,-14.6,-15.8
 PA-08,House,PA,8,R+4,-8.5,True,Paige Cognetti,Democratic,D,154060,54.5,True,False,9.0,17.0,17.5
 PA-08,House,PA,8,R+4,-8.5,True,Rob Bresnahan Jr.,Republican,R,128739,45.5,False,True,-9.0,-17.0,-17.5
-PA-09,House,PA,9,R+19,-37.9,True,Dan Meuser,Republican,R,165751,61.4,True,True,22.9,-15.1,-15.0
-PA-09,House,PA,9,R+19,-37.9,True,Rachel Wallace,Democratic,D,104028,38.6,False,False,-22.9,15.1,15.0
+PA-09,House,PA,9,R+19,-37.9,True,Dan Meuser,Republican,R,165916,61.5,True,True,22.9,-15.1,-15.0
+PA-09,House,PA,9,R+19,-37.9,True,Rachel Wallace,Democratic,D,104078,38.5,False,False,-22.9,15.1,15.0
 PA-10,House,PA,10,R+3,-5.2,True,Janelle Stelson,Democratic,D,175175,55.2,True,False,10.4,16.4,15.6
 PA-10,House,PA,10,R+3,-5.2,True,Scott Perry,Republican,R,142253,44.8,False,True,-10.4,-16.4,-15.6
 PA-11,House,PA,11,R+11,-21.4,True,Lloyd Smucker,Republican,R,167894,55.4,True,True,10.8,-11.2,-10.6
