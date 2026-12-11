@@ -558,7 +558,7 @@ NV-03,House,NV,3,D+1,-0.7,True,Marty O'Donnell,Republican,R,103629,38.0,False,Fa
 NV-04,House,NV,4,D+2,2.8,True,Steven Horsford,Democratic,D,153396,60.5,True,True,22.9,18.9,20.1
 NV-04,House,NV,4,D+2,2.8,True,Cody Whipple,Republican,R,95401,37.6,False,False,-22.9,-18.9,-20.1
 NH Senate,Senate,NH,0,D+2,2.8,True,Chris Pappas,Democratic,D,356425,55.9,True,False,13.8,9.8,11.0
-NH Senate,Senate,NH,0,D+2,2.8,True,John Sununu,Republican,R,268712,42.2,False,False,-13.8,-9.8,-11.0
+NH Senate,Senate,NH,0,D+2,2.8,True,John Sununu,Republican,R,268682,42.2,False,False,-13.8,-9.8,-11.0
 NH Governor,Governor,NH,0,D+2,2.8,True,Kelly Ayotte,Republican,R,324734,51.4,True,True,4.3,8.3,7.1
 NH Governor,Governor,NH,0,D+2,2.8,True,Cinde Warmington,Democratic,D,297834,47.1,False,False,-4.3,-8.3,-7.1
 NH-01,House,NH,1,D+2,2.0,True,Stefany Shaheen,Democratic,D,180763,57.0,True,False,14.1,10.1,12.1
