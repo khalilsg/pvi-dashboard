@@ -406,10 +406,10 @@ LA-03,House,LA,3,R+18,,True,Clay Higgins,Republican,R,129203,55.0,True,True,,,
 LA-03,House,LA,3,R+18,,True,John Day,Democratic,D,49163,20.9,False,False,,,
 LA-04,House,LA,4,R+17,,True,Mike Johnson,Republican,R,134750,58.5,True,True,,,
 LA-04,House,LA,4,R+17,,True,Conrad Cable,Democratic,D,52899,23.0,False,False,,,
-LA-05,House,LA,5,R+17,,False,Patricia Moore,Democratic,D,40786,17.9,False,False,,,
-LA-05,House,LA,5,R+17,,False,Gabe Firment,Republican,R,39126,17.2,False,False,,,
-LA-06,House,LA,6,R+16,,False,Chauna Banks,Democratic,D,51004,19.4,False,False,,,
-LA-06,House,LA,6,R+16,,False,Blake Miguez,Republican,R,50376,19.2,False,False,,,
+LA-05,House,LA,5,R+17,,False,Gabe Firment,Republican,R,0,,False,False,,,
+LA-05,House,LA,5,R+17,,False,Patricia Moore,Democratic,D,0,,False,False,,,
+LA-06,House,LA,6,R+16,,False,Chauna Banks,Democratic,D,0,,False,False,,,
+LA-06,House,LA,6,R+16,,False,Blake Miguez,Republican,R,0,,False,False,,,
 ME Senate,Senate,ME,0,D+4,6.9,True,Troy Jackson,Democratic,D,379629,52.8,True,False,5.7,-2.3,-1.2
 ME Senate,Senate,ME,0,D+4,6.9,True,Susan Collins,Republican,R,338596,47.1,False,True,-5.7,2.3,1.2
 ME Governor,Governor,ME,0,D+4,6.9,True,Hannah Pingree,Democratic,D,391364,54.2,True,False,16.4,8.4,9.5
